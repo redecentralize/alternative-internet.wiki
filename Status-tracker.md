@@ -1,5 +1,5 @@
 | Project         | Status          | Notes  |
-| -------------   | ------------- | ----- |
+| -------------   | :-------------: | -----: |
 | Email           | Success!        |        |
 | NNTP            | Niche           |        |
 | IRC             | Niche           |        |
@@ -20,13 +20,39 @@
 | Trackback       | Floundering     |        |
 | FriendConnect   | Dead            |        |
 | identi.ca       | Dead            |        |
-| pump.io         | Floundering     |        |
+| pump.io         | Dead            |        |
 | OpenAuth        | Floundering     |        |
-| urbit           | Nascent         |        |
-| matrix          | Nascent         |        |
+| Urbit           | Nascent         |        |
+| Matrix          | Nascent         |        |
 | ipfs            | Nascent         |        |
 | Mixminion       | Dead            |        |
 | Tor             | Niche           |        |
 | Serval          | Dead            |        |
 | Retroshare      | Niche           |        |
-|                 |                 |        |
+| PSYC            | Dead            |        |
+| Ampify          | Dead            |        |
+| PubSubHubbub    | Dead            |        |
+| Lorea           | Dead            |        |
+| Twister         | Dead            |        |
+| Movim           | Floundering     |        |
+| Camlistore      | Floundering     |        |
+| RedMatrix       | Dead            |        |
+| Friendica       | Floundering     |        |
+| Phoenix         | Dead            |        |
+| Scuttlebutt     | Nascent         |        |
+| Kune            | Floundering     |        |
+| Wave            | Floundering     |        |
+| ShareIt         | Dead            |        |
+| Tent            | Dead            |        |
+| WebFist         | Dead            |        |
+| GrimWire        | Dead            |        |
+| PeerServer      | Niche           |        |
+| BuddyCloud      | Dead            |        |
+| webOrganiZm     | Dead            |        |
+| BaseParadigm    | Dead            |        |
+| Tonika          | Dead            |        |
+| Telehash        | Dead            |        |
+| Drogulus        | Dead            |        |
+| Vole            | Dead            |        |
+| Firecloud       | dead            |        |
+| Cryptosphere    | Dead            |        |
